@@ -1,6 +1,6 @@
 # Équipe du projet
 
-|   Membres du projet     |                                Informations                                 |
+|   Membres du projet     | |
 | ----------------------  | --------------------------------------------------------------------------- |
 |    Giorgios Doussis     | <img src="https://avatars.githubusercontent.com/u/40198990?v=4" width="35"> |
 
